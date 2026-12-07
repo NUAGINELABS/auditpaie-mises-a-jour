@@ -20,7 +20,7 @@ Téléchargez la dernière version dans **Releases** (à droite de cette page) :
    Si Windows affiche « Windows a protégé votre ordinateur » : *Informations complémentaires* › *Exécuter quand même*.
 3. Audit Paie s'ouvre ; un raccourci est créé sur le Bureau et dans le menu Démarrer.
 
-**Mac** (processeurs Apple M1 et suivants) : `AuditPaie-<version>-mac.zip`
+**Mac** (processeurs Apple M1 et suivants, macOS 15 ou plus récent) : `AuditPaie-<version>-mac.zip`
 1. Double-cliquez sur le fichier pour le décompresser, puis glissez **Audit Paie** dans **Applications**.
 2. Au premier lancement, si le Mac refuse d'ouvrir l'application : *Réglages Système* › *Confidentialité et
    sécurité* › en bas, *Ouvrir quand même* à côté de « Audit Paie ».
