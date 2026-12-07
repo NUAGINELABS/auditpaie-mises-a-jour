@@ -1,9 +1,9 @@
 # Audit Paie — téléchargement
 
-## Dernière version : 1.1.4
+## Dernière version : 1.1.5
 
-- **Windows** : [AuditPaie-1.1.4-windows.zip](https://github.com/NUAGINELABS/auditpaie-mises-a-jour/releases/download/v1.1.4/AuditPaie-1.1.4-windows.zip)
-- **Mac** (puce Apple M1 ou plus récente, macOS 15 ou plus récent) : [AuditPaie-1.1.4-mac.zip](https://github.com/NUAGINELABS/auditpaie-mises-a-jour/releases/download/v1.1.4/AuditPaie-1.1.4-mac.zip)
+- **Windows** : [AuditPaie-1.1.5-windows.zip](https://github.com/NUAGINELABS/auditpaie-mises-a-jour/releases/download/v1.1.5/AuditPaie-1.1.5-windows.zip)
+- **Mac** (puce Apple M1 ou plus récente, macOS 15 ou plus récent) : [AuditPaie-1.1.5-mac.zip](https://github.com/NUAGINELABS/auditpaie-mises-a-jour/releases/download/v1.1.5/AuditPaie-1.1.5-mac.zip)
 
 ## Installer
 
